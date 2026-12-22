@@ -1,5 +1,13 @@
 # Comment
 person {
-    id # default id type is 32 bytes, required in c code
+    id {
+    	@generate "c file with sds_gen function" or (
+		// c Code Block
+	)
+
+	@init
+
+	!lazy
+    }
 
 }
